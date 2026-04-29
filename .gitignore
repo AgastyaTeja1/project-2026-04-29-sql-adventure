@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+build/
+.env
+.env.local
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.vite/
+public/sql-wasm.wasm
